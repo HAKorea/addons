@@ -1,4 +1,4 @@
-#ARG BUILD_FROM="alpine:latest"
+ARG BUILD_FROM="alpine:latest"
 ARG BUILD_FROM
 FROM $BUILD_FROM
 LABEL version="1.0" description="OwnTracks Recorder for Hass"
